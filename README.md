@@ -13,8 +13,19 @@
 <details>
   <summary><strong>Table of Contents</strong></summary>
 
+- [Introduction](#introduction)  
+- [What is SSL?](#what-is-ssl)  
+- [Why SSL?](#why-ssl)  
+- [How SSL Works](#how-ssl-works)  
+- [How to Get an SSL Certificate](#how-to-get-an-ssl-certificate)  
+- [Different SSL Providers](#different-ssl-providers)  
+- [Detailed Comparison of SSL Providers](#detailed-comparison-of-ssl-providers)  
+- [Recommendation Table](#recommendation-table)  
+- [Contact Information](#contact-information)  
+- [References](#references)  
 
 </details>
+
 
 ---
 ## Introduction
